@@ -30,6 +30,9 @@ Because SmartOS is built using GCC, and OpenIndiana 151 lacks some bug fixes, yo
 ## Replacing the brand and vm directories
 
 Until these changes are incorporated into SmartOS proper, you will need to create loopback mounts on top of `/usr/lib/brand` and `/usr/vm`. Another alternative would be to modify your boot media (either the USB platform, or `boot_archive` if you are netbooting).
+The ipkg brand is added to the proptable.js. This changes have to integrate in file props.js
+
+    /path/to/node expander.js > props.js
 
     mount -F lofs /opt/smartos-ipkg/overlay/usr/lib/brand /usr/lib/brand
     mount -F lofs /opt/smartos-ipkg/overlay/usr/vm /usr/vm
