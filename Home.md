@@ -14,7 +14,7 @@ This code is experimental. It works, but it requires work to work. There are sti
 * Boot and configure a SmartOS host with stable storage
 * Copy and import the OI template on the SmartOS system
 
-The image manifest oi-ds.mf:
+The image manifest oi-ds.mf (create uuid with `uuid`):
 
     {
       "v": 2,
@@ -36,7 +36,7 @@ The image manifest oi-ds.mf:
           "sha1": "5f3340292813d60eda1dea39e1447b0970661b12",
           "compression": "bzip2"
        }
-      ],f88b3d86-d4fe-11e7-a896-278f9e4b92a0
+      ],
       "requirements": {
        "networks": [
          {
@@ -44,7 +44,7 @@ The image manifest oi-ds.mf:
            "description": "public"
          }
        ]
-      }/zones/82dfc99c-177e-c0fa-bfe0-e6a02d5687ee/root/var
+      }
     }
 
  * `imgadm install -m oi-ds.mf -f oi-151a.zfs`
