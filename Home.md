@@ -13,7 +13,39 @@ This code is experimental. It works, but it requires work to work. There are sti
  * `/opt/smartos-ipkg/bin/setup.sh /zones/oi-151a /root/oi-151a.zfs`
 * Boot and configure a SmartOS host with stable storage
 * Copy and import the OI template on the SmartOS system
- * `cat oi-151a.zfs | zfs recv zones/oi-151a`
+
+    {
+      "v": 2,
+      "uuid": "f88b3d86-d4fe-11e7-a896-278f9e4b92a0",
+      "name": "openindiana",
+      "version": "2017.0.0.0",
+      "description": "A 64-bit Openindiana image",
+      "owner": "00000000-0000-0000-0000-000000000000",
+      "state": "active",
+      "disabled": false,
+      "public": true,
+      "published_at": "2017-11-29T14:34:54Z",
+      "type": "zone-dataset",
+      "os": "illumos",
+      "files": [
+        {
+          "path": "oi-dev1.zfs.bz2",
+          "size": 576820993,
+          "sha1": "5f3340292813d60eda1dea39e1447b0970661b12",
+          "compression": "bzip2"
+       }
+      ],
+      "requirements": {
+       "networks": [
+         {
+           "name": "net0",
+           "description": "public"
+         }
+       ]
+      }
+    }
+
+ * `imgadm install -m oi-ds.mf -f oi-151a.zfs`
 
 ## Preparing the OpenIndiana template for use
 
@@ -48,7 +80,7 @@ The zone creation process is the same as creating a "joyent" brand zone; we just
       "autoboot": "true",
       "default_gateway": "10.80.10.1",
       "dns_domain": "local",
-      "dataset_uuid": "templates/oi-151a",
+      "image_uid": "f88b3d86-d4fe-11e7-a896-278f9e4b92a0",
       "nics": [
         {
           "nic_tag": "admin",
