@@ -14,6 +14,8 @@ This code is experimental. It works, but it requires work to work. There are sti
 * Boot and configure a SmartOS host with stable storage
 * Copy and import the OI template on the SmartOS system
 
+The image manifest oi-ds.mf:
+
     {
       "v": 2,
       "uuid": "f88b3d86-d4fe-11e7-a896-278f9e4b92a0",
@@ -27,14 +29,14 @@ This code is experimental. It works, but it requires work to work. There are sti
       "published_at": "2017-11-29T14:34:54Z",
       "type": "zone-dataset",
       "os": "illumos",
-      "files": [
+      "files": [f88b3d86-d4fe-11e7-a896-278f9e4b92a0
         {
-          "path": "oi-dev1.zfs.bz2",
+          "path": "oi-dev1.zfs",
           "size": 576820993,
           "sha1": "5f3340292813d60eda1dea39e1447b0970661b12",
           "compression": "bzip2"
        }
-      ],
+      ],f88b3d86-d4fe-11e7-a896-278f9e4b92a0
       "requirements": {
        "networks": [
          {
