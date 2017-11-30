@@ -44,7 +44,7 @@ The image manifest oi-ds.mf:
            "description": "public"
          }
        ]
-      }
+      }/zones/82dfc99c-177e-c0fa-bfe0-e6a02d5687ee/root/var
     }
 
  * `imgadm install -m oi-ds.mf -f oi-151a.zfs`
@@ -86,7 +86,6 @@ The zone creation process is the same as creating a "joyent" brand zone; we just
       "nics": [
         {
           "nic_tag": "admin",
-          "model": "virtio",
           "ip": "10.80.10.90",
           "netmask": "255.255.255.0",
           "gateway": "10.80.10.1",
