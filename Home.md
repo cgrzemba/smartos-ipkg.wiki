@@ -69,7 +69,7 @@ The ipkg brand is added to the proptable.js. This changes have to integrate in f
     /path/to/node expander.js > props.js
 
     mount -F lofs /opt/smartos-ipkg/overlay/usr/lib/brand /usr/lib/brand
-    mount -F lofs /opt/smartos-ipkg/overlay/usr/vm /usr/vm
+    mount -F lofs /opt/smartos-ipkg/overlay/usr/vm/node_modules /usr/vm/node_modules
 
 ## Create the ipkg zone
 
