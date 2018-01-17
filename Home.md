@@ -71,6 +71,8 @@ The ipkg brand is added to the proptable.js. This changes have to integrate in f
     mount -F lofs /opt/smartos-ipkg/overlay/usr/lib/brand /usr/lib/brand
     mount -F lofs /opt/smartos-ipkg/overlay/usr/vm/node_modules /usr/vm/node_modules
 
+You can create an SMF in /opt/custom/smf for do the mount.
+
 ## Create the ipkg zone
 
 The zone creation process is the same as creating a "joyent" brand zone; we just need to change the brand name.
