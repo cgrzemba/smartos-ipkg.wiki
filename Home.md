@@ -29,7 +29,7 @@ The image manifest oi-ds.mf (create uuid with `uuid`):
       "published_at": "2017-11-29T14:34:54Z",
       "type": "zone-dataset",
       "os": "illumos",
-      "files": [f88b3d86-d4fe-11e7-a896-278f9e4b92a0
+      "files": [
         {
           "path": "oi-dev1.zfs",
           "size": 576820993,
